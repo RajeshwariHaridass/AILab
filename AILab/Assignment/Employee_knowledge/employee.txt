@@ -1,0 +1,116 @@
+Below is an expanded and more detailed policy document in the same structured format:
+
+---
+
+### Hybrid Work & Flexible Scheduling Policy
+
+Employees may opt for hybrid work arrangements subject to role suitability.
+Flexible start times between 7:00–10:00 permitted with manager approval.
+Core collaboration hours remain 10:00–16:00 local time.
+Employees must ensure availability via corporate communication tools during working hours.
+Remote workspace must comply with ergonomic and safety standards.
+
+---
+
+### Information Classification Policy
+
+Company information is classified as Public, Internal, Confidential, or Restricted.
+Access to Confidential and Restricted data requires role-based authorization.
+Data classification labels must be applied to documents and emails.
+Improper classification may result in disciplinary action.
+
+---
+
+### Acceptable Use of AI Tools Policy
+
+Use of AI tools must comply with data privacy regulations.
+Confidential data must not be entered into unauthorized AI platforms.
+AI-generated content must be reviewed for accuracy before use.
+Employees must disclose AI-assisted outputs where required.
+
+---
+
+### Mobile Device Management (MDM) Policy
+
+All company-issued mobile devices must enroll in MDM.
+Security patches must be installed within 7 days of release.
+Lost or stolen devices must be reported within 1 hour.
+Remote wipe may be executed for compromised devices.
+
+---
+
+### Cloud Security Policy
+
+Cloud services must be approved by IT Security.
+Multi-factor authentication (MFA) required for all cloud access.
+Cloud storage must comply with company encryption standards.
+Periodic cloud access audits will be conducted.
+
+---
+
+### Data Privacy & Protection Policy
+
+Personal data processing must comply with applicable regulations.
+Data collection limited to legitimate business purposes.
+Employees must complete annual privacy training.
+Data breach notifications must follow regulatory timelines.
+
+---
+
+### Vendor Management Policy
+
+Vendors must undergo security and compliance assessment.
+Contracts must include data protection clauses.
+Performance reviews conducted annually.
+High-risk vendors require executive approval.
+
+---
+
+### Change Management Policy
+
+All system changes must be documented and approved.
+Risk assessment required before implementation.
+Emergency changes must be reviewed retrospectively.
+Change logs maintained for audit purposes.
+
+---
+
+### Risk Management Policy
+
+Enterprise risks identified and documented quarterly.
+Risk mitigation plans assigned to accountable owners.
+High-impact risks escalated to executive leadership.
+Annual risk assessment report submitted to the board.
+
+---
+
+### Business Ethics Policy
+
+Employees must adhere to ethical decision-making standards.
+Insider trading strictly prohibited.
+Fair competition practices must be followed.
+Violations subject to disciplinary action.
+
+---
+
+### Workplace Harassment Prevention Policy
+
+Zero tolerance for harassment of any form.
+Complaints handled confidentially.
+Mandatory annual anti-harassment training.
+Retaliation against complainants prohibited.
+
+---
+
+### Remote Access Monitoring Policy
+
+All remote sessions logged for security monitoring.
+Suspicious login attempts trigger automated alerts.
+Access from high-risk geographies may be restricted.
+Logs retained as per retention policy.
+
+---
+
+### Disaster Recovery Policy
+
+Disaster recovery plan reviewed annually.

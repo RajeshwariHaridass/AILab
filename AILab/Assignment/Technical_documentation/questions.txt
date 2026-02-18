@@ -1,0 +1,9 @@
+What endpoint is used to refresh an access token?
+
+How can a user account be permanently deleted?
+
+What is the API rate limit per API key?
+
+What HTTP status code is returned when the rate limit is exceeded?
+
+What is the maximum allowed file upload size?

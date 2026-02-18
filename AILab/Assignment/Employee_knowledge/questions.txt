@@ -1,0 +1,9 @@
+What are the core collaboration hours under the Hybrid Work & Flexible Scheduling Policy?
+
+How is company information classified under the Information Classification Policy?
+
+Within how many days must security patches be installed under the Mobile Device Management (MDM) Policy?
+
+What authentication method is required for all cloud access under the Cloud Security Policy?
+
+How often is the disaster recovery plan reviewed under the Disaster Recovery Policy?

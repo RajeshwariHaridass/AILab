@@ -1,0 +1,115 @@
+Below is the same type of operational document, but structured in a different format (Ticket ID–based operational log style):
+
+---
+
+## Customer Support & API Operations Log (Structured Format)
+
+**Ticket ID:** CS-101
+**Category:** Authentication
+**Problem:** User session invalid immediately after login.
+**Diagnosis:** Expired JWT token with mismatched refresh policy.
+**Action Taken:** Issued new access token via POST /auth/token/refresh and invalidated old sessions.
+**Status:** Resolved
+
+---
+
+**Ticket ID:** CS-102
+**Category:** Billing
+**Problem:** Recurring subscription charged after cancellation request.
+**Diagnosis:** Cancellation scheduled but not immediate.
+**Action Taken:** Verified via GET /payments/subscriptions/{id}; processed prorated refund via POST /payments/{id}/refund.
+**Status:** Resolved
+
+---
+
+**Ticket ID:** CS-103
+**Category:** API Access
+**Problem:** 403 error when accessing admin endpoint.
+**Diagnosis:** Role missing required permission scope.
+**Action Taken:** Updated role mapping via POST /admin/permissions/assign.
+**Status:** Resolved
+
+---
+
+**Ticket ID:** CS-104
+**Category:** File Management
+**Problem:** Upload failing with timeout error.
+**Diagnosis:** Network latency and large payload size.
+**Action Taken:** Enabled chunked upload and recommended stable network connection.
+**Status:** Monitoring
+
+---
+
+**Ticket ID:** CS-105
+**Category:** Notifications
+**Problem:** Webhook delivery failing with 500 error.
+**Diagnosis:** Incorrect endpoint signature validation.
+**Action Taken:** Regenerated webhook secret and reconfigured POST /webhooks endpoint.
+**Status:** Resolved
+
+---
+
+**Ticket ID:** CS-106
+**Category:** Security
+**Problem:** Suspicious login from new geography.
+**Diagnosis:** Triggered anomaly detection rule.
+**Action Taken:** Temporarily locked account and enforced password reset.
+**Status:** Resolved
+
+---
+
+**Ticket ID:** CS-107
+**Category:** Data Integrity
+**Problem:** Invalid JSON payload rejected.
+**Diagnosis:** Schema validation failure.
+**Action Taken:** Provided corrected schema example and revalidated request.
+**Status:** Resolved
+
+---
+
+**Ticket ID:** CS-108
+**Category:** Performance
+**Problem:** High API latency reported.
+**Diagnosis:** Rate limit exceeded (100 requests/minute).
+**Action Taken:** Implemented request throttling and optimized caching layer.
+**Status:** Optimized
+
+---
+
+**Ticket ID:** CS-109
+**Category:** Account Management
+**Problem:** User requested permanent account deletion.
+**Diagnosis:** Verified identity and data ownership.
+**Action Taken:** Executed DELETE /users/me?mode=hard and confirmed data purge per retention policy.
+**Status:** Completed
+
+---
+
+**Ticket ID:** CS-110
+**Category:** Infrastructure
+**Problem:** Service availability concern.
+**Diagnosis:** Checked system metrics and uptime logs.
+**Action Taken:** Verified GET /health and GET /status endpoints operational.
+**Status:** Operational
+
+---
+
+**Ticket ID:** CS-111
+**Category:** Billing Adjustment
+**Problem:** Partial refund request for unused service period.
+**Diagnosis:** Eligible within refund window.
+**Action Taken:** Processed partial refund via POST /payments/charges/{id}/refund.
+**Status:** Completed
+
+---
+
+**Ticket ID:** CS-112
+**Category:** Access Control
+**Problem:** Admin privileges need removal.
+**Diagnosis:** Role reassignment required.
+**Action Taken:** Executed DELETE /admin/users/{id}/roles/{role}.
+**Status:** Updated
+
+---
+
+

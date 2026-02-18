@@ -1,0 +1,9 @@
+What endpoint was used to refresh the expired JWT token in Ticket CS-101?
+
+How was the prorated refund processed in Ticket CS-102?
+
+What caused the 403 error in Ticket CS-103?
+
+What is the stated API rate limit mentioned in Ticket CS-108?
+
+Which endpoints were verified in Ticket CS-110 to confirm service availability?

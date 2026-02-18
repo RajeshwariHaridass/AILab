@@ -1,0 +1,44 @@
+### Force Majeure Clause
+Neither party shall be liable for failure or delay in performance due to causes beyond its reasonable control including natural disasters, acts of war, terrorism, government restrictions, labor disputes, or pandemics.
+The affected party must notify the other party in writing within ten (10) days of the occurrence.
+The affected party shall use reasonable efforts to mitigate the impact of the force majeure event.
+
+### Termination Clause
+Either party may terminate this Agreement upon thirty (30) days prior written notice.
+Immediate termination is permitted in the event of material breach or unlawful conduct.
+Upon termination, all outstanding payment obligations shall become immediately due.
+
+### Confidentiality Clause
+Each party agrees not to disclose confidential information without prior written consent of the disclosing party.
+Confidentiality obligations shall survive termination of this Agreement for a period of five (5) years.
+Confidential information shall be used solely for purposes of fulfilling obligations under this Agreement.
+
+### Data Protection Clause
+All personal data shall be processed in compliance with applicable data protection laws.
+Personal data must be encrypted both at rest and in transit.
+Access to personal data shall be restricted to authorized personnel only.
+
+### Liability Limitation Clause
+The total aggregate liability under this Agreement shall not exceed the total fees paid by the client during the twelve (12) months preceding the claim.
+Neither party shall be liable for indirect, incidental, or consequential damages.
+
+### Indemnification Clause
+The service provider shall indemnify and hold harmless the client from claims arising out of negligence, willful misconduct, or intellectual property infringement.
+The indemnifying party shall assume control of the defense of such claims.
+
+### Arbitration Clause
+Any dispute arising out of or relating to this Agreement shall be resolved through binding arbitration.
+The arbitration shall be conducted in accordance with the agreed arbitration rules.
+The decision of the arbitrator shall be final and binding on both parties.
+
+### Governing Law Clause
+This Agreement shall be governed by and construed in accordance with the laws specified in the contract.
+The parties consent to jurisdiction as defined under this Agreement.
+
+### Data Breach Notification Clause
+In the event of a data breach, the affected party must notify the other party within seventy-two (72) hours of discovery.
+The notification shall include details of the nature and scope of the breach.
+
+### Intellectual Property Clause
+All intellectual property developed under this Agreement shall remain the exclusive property of the client unless otherwise agreed in writing.
+The service provider shall not claim ownership rights over client-owned materials.

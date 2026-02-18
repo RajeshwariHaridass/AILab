@@ -1,0 +1,86 @@
+### Authentication API
+To authenticate a user, send a POST request to /auth/login.
+Request body must include:
+{
+  "email": "user@example.com",
+  "password": "user_password"
+}
+On success, the API returns:
+{
+  "access_token": "jwt_token",
+  "refresh_token": "refresh_token",
+  "expires_in": 3600
+}
+To refresh a token, send POST /auth/token/refresh with the refresh_token in the body.
+
+### User Management API
+To retrieve current user details, send GET /users/me with Authorization header:
+Authorization: Bearer <access_token>
+To update user information:
+PUT /users/me
+{
+  "name": "Updated Name",
+  "timezone": "UTC"
+}
+To delete a user account permanently:
+DELETE /users/me?mode=hard
+
+### Payment Processing API
+To create a payment:
+POST /payments
+{
+  "amount": 100,
+  "currency": "USD",
+  "payment_method_id": "pm_123"
+}
+To capture an authorized payment:
+POST /payments/{id}/capture
+To issue a refund:
+POST /payments/{id}/refund
+
+### Webhooks
+To register a webhook endpoint:
+POST /webhooks
+{
+  "url": "https://example.com/webhook",
+  "events": ["payment.success", "payment.failed"]
+}
+Each webhook request includes a signature header:
+X-Signature: <generated_signature>
+Webhook signatures must be validated using your webhook secret.
+
+### Rate Limiting
+API requests are limited to 100 requests per minute per API key.
+If the rate limit is exceeded, the API returns:
+HTTP 429 Too Many Requests
+Clients should implement exponential backoff before retrying.
+
+### File Upload API
+Maximum file size allowed is 10MB.
+To upload a file:
+POST /files/upload
+Content-Type: multipart/form-data
+If file exceeds size limit, API returns:
+HTTP 413 Payload Too Large
+
+### Error Handling
+Standard error response format:
+{
+  "error": {
+    "code": "ERROR_CODE",
+    "message": "Human readable message"
+  }
+}
+Common HTTP status codes:
+400 - Bad Request
+401 - Unauthorized
+403 - Forbidden
+500 - Internal Server Error
+
+### Health & Status Endpoints
+To check system health:
+GET /health
+To check API version:
+GET /version
+To check service status:
+GET /status
